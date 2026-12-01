@@ -201,7 +201,8 @@ class dreamy: public QMainWindow
     auto activity = QJniObject
       (QNativeInterface::QAndroidApplication::context());
 
-    activity.callMethod<void> ("finishAndRemoveTask");
+    if(activity.isValid())
+      activity.callMethod<void> ("finishAndRemoveTask");
 #endif
 #endif
   }
