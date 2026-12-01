@@ -43,9 +43,7 @@ class dreamy_options: public QDialog
  public:
   static QString settings_filename(void)
   {
-    QDir dir;
-
-    dir.mkdir(QDir::homePath() + QDir::separator() + ".dreamy");
+    QDir().mkpath(QDir::homePath() + QDir::separator() + ".dreamy");
     return QDir::homePath() +
       QDir::separator() +
       ".dreamy" +
