@@ -27,5 +27,5 @@
 
 #ifndef _dreamy_version_h_
 #define _dreamy_version_h_
-#define DREAMY_VERSION "2025.05.14"
+#define DREAMY_VERSION "2026.12.03"
 #endif
